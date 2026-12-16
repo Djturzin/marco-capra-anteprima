@@ -1,0 +1,588 @@
+[
+ {
+  "name": "logo-dicitura-ministeriale",
+  "file": "img/s/logo-dicitura-ministeriale.webp",
+  "w": 100,
+  "h": 71,
+  "orig": "100x71",
+  "src": "00 - global (header-footer-menu)/LOGO-DICITURA-MINISTERIALE.jpg"
+ },
+ {
+  "name": "marco-capra-cantina",
+  "file": "img/s/marco-capra-cantina.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "01 - home/Marco-capra-cantina.webp",
+  "small": "img/s/marco-capra-cantina-960.webp"
+ },
+ {
+  "name": "grappolo-uva",
+  "file": "img/s/grappolo-uva.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "01 - home/grappolo-uva.webp",
+  "small": "img/s/grappolo-uva-960.webp"
+ },
+ {
+  "name": "paesaggio",
+  "file": "img/s/paesaggio.webp",
+  "w": 1920,
+  "h": 1279,
+  "orig": "1920x1279",
+  "src": "01 - home/paesaggio.webp",
+  "small": "img/s/paesaggio-960.webp"
+ },
+ {
+  "name": "seitremenda",
+  "file": "img/s/seitremenda.webp",
+  "w": 600,
+  "h": 1211,
+  "orig": "600x1211",
+  "src": "01 - home/seitremenda.webp"
+ },
+ {
+  "name": "tappi-sughero-marco-capra",
+  "file": "img/s/tappi-sughero-marco-capra.webp",
+  "w": 1280,
+  "h": 853,
+  "orig": "1280x853",
+  "src": "01 - home/tappi-sughero-marco-capra.webp",
+  "small": "img/s/tappi-sughero-marco-capra-960.webp"
+ },
+ {
+  "name": "testanvisca",
+  "file": "img/s/testanvisca.webp",
+  "w": 600,
+  "h": 1211,
+  "orig": "600x1211",
+  "src": "01 - home/testanvisca.webp"
+ },
+ {
+  "name": "vigne",
+  "file": "img/s/vigne.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "01 - home/vigne.webp",
+  "small": "img/s/vigne-960.webp"
+ },
+ {
+  "name": "botti",
+  "file": "img/s/botti.webp",
+  "w": 500,
+  "h": 350,
+  "orig": "500x350",
+  "src": "02 - azienda/botti.webp"
+ },
+ {
+  "name": "famiglia-capra",
+  "file": "img/s/famiglia-capra.webp",
+  "w": 300,
+  "h": 210,
+  "orig": "300x210",
+  "src": "02 - azienda/famiglia-capra.jpg"
+ },
+ {
+  "name": "la-nostra-terra",
+  "file": "img/s/la-nostra-terra.webp",
+  "w": 500,
+  "h": 350,
+  "orig": "500x350",
+  "src": "02 - azienda/la-nostra-terra.webp"
+ },
+ {
+  "name": "marco-capra-azienda",
+  "file": "img/s/marco-capra-azienda.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "02 - azienda/marco-capra-azienda.webp",
+  "small": "img/s/marco-capra-azienda-960.webp"
+ },
+ {
+  "name": "marco-capra-cantina-2",
+  "file": "img/s/marco-capra-cantina-2.webp",
+  "w": 1920,
+  "h": 1080,
+  "orig": "1920x1080",
+  "src": "02 - azienda/marco-capra-cantina-2.webp",
+  "small": "img/s/marco-capra-cantina-2-960.webp"
+ },
+ {
+  "name": "marco-capra-cantina-botti",
+  "file": "img/s/marco-capra-cantina-botti.webp",
+  "w": 510,
+  "h": 770,
+  "orig": "510x770",
+  "src": "02 - azienda/marco-capra-cantina-botti.webp"
+ },
+ {
+  "name": "marco-capra-persone",
+  "file": "img/s/marco-capra-persone.webp",
+  "w": 1280,
+  "h": 853,
+  "orig": "1280x853",
+  "src": "02 - azienda/marco-capra-persone.webp",
+  "small": "img/s/marco-capra-persone-960.webp"
+ },
+ {
+  "name": "marco-capra-primo-piano",
+  "file": "img/s/marco-capra-primo-piano.webp",
+  "w": 853,
+  "h": 1280,
+  "orig": "853x1280",
+  "src": "02 - azienda/marco-capra-primo-piano.webp"
+ },
+ {
+  "name": "tommaso-capra",
+  "file": "img/s/tommaso-capra.webp",
+  "w": 300,
+  "h": 210,
+  "orig": "300x210",
+  "src": "02 - azienda/tommaso-capra.jpg"
+ },
+ {
+  "name": "panorama",
+  "file": "img/s/panorama.webp",
+  "w": 1920,
+  "h": 1081,
+  "orig": "1920x1081",
+  "src": "03 - visite-in-cantina-e-degustazioni/Panorama.webp",
+  "small": "img/s/panorama-960.webp"
+ },
+ {
+  "name": "degustazione-visite",
+  "file": "img/s/degustazione-visite.webp",
+  "w": 720,
+  "h": 1080,
+  "orig": "720x1080",
+  "src": "03 - visite-in-cantina-e-degustazioni/degustazione-visite.webp"
+ },
+ {
+  "name": "visita-in-cantina-botte",
+  "file": "img/s/visita-in-cantina-botte.webp",
+  "w": 853,
+  "h": 1280,
+  "orig": "853x1280",
+  "src": "03 - visite-in-cantina-e-degustazioni/visita-in-cantina-botte.webp"
+ },
+ {
+  "name": "foglie-di-vite",
+  "file": "img/s/foglie-di-vite.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "04 - download (imagens da pagina)/foglie-di-vite.webp",
+  "small": "img/s/foglie-di-vite-960.webp"
+ },
+ {
+  "name": "vendemmia",
+  "file": "img/s/vendemmia.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "04 - download (imagens da pagina)/vendemmia.webp",
+  "small": "img/s/vendemmia-960.webp"
+ },
+ {
+  "name": "seitremenda-tappi",
+  "file": "img/s/seitremenda-tappi.webp",
+  "w": 960,
+  "h": 1440,
+  "orig": "960x1440",
+  "src": "05 - contatti/seitremenda-tappi.webp"
+ },
+ {
+  "name": "visita-in-cantina",
+  "file": "img/s/visita-in-cantina.webp",
+  "w": 1920,
+  "h": 1280,
+  "orig": "1920x1280",
+  "src": "06 - privacy-policy/visita-in-cantina.webp",
+  "small": "img/s/visita-in-cantina-960.webp"
+ },
+ {
+  "name": "vini-copertina",
+  "file": "img/s/vini-copertina.webp",
+  "w": 1920,
+  "h": 1080,
+  "orig": "1920x1080",
+  "src": "07 - category-vini/vini-copertina.webp",
+  "small": "img/s/vini-copertina-960.webp"
+ },
+ {
+  "name": "altalena",
+  "file": "img/s/altalena.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "08 - vino-seitremenda/Altalena.webp"
+ },
+ {
+  "name": "giostra",
+  "file": "img/s/giostra.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "08 - vino-seitremenda/Giostra.webp"
+ },
+ {
+  "name": "marcocapra-giocooca-1",
+  "file": "img/s/marcocapra-giocooca-1.webp",
+  "w": 1547,
+  "h": 1107,
+  "orig": "1547x1107",
+  "src": "08 - vino-seitremenda/MarcoCapra_GiocoOca-1.webp",
+  "small": "img/s/marcocapra-giocooca-1-960.webp"
+ },
+ {
+  "name": "orsetto",
+  "file": "img/s/orsetto.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "08 - vino-seitremenda/Orsetto.webp"
+ },
+ {
+  "name": "palline",
+  "file": "img/s/palline.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "08 - vino-seitremenda/Palline.webp"
+ },
+ {
+  "name": "scivolo-1",
+  "file": "img/s/scivolo-1.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "08 - vino-seitremenda/Scivolo-1.webp"
+ },
+ {
+  "name": "triciclo",
+  "file": "img/s/triciclo.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "08 - vino-seitremenda/Triciclo.webp"
+ },
+ {
+  "name": "sei-tremenda-logo",
+  "file": "img/s/sei-tremenda-logo.webp",
+  "w": 768,
+  "h": 127,
+  "orig": "768x127",
+  "src": "08 - vino-seitremenda/sei-tremenda-logo.webp"
+ },
+ {
+  "name": "aeroplano",
+  "file": "img/s/aeroplano.webp",
+  "w": 768,
+  "h": 558,
+  "orig": "768x558",
+  "src": "15 - vino-testanvisca/Aeroplano-.webp"
+ },
+ {
+  "name": "bambino",
+  "file": "img/s/bambino.webp",
+  "w": 768,
+  "h": 558,
+  "orig": "768x558",
+  "src": "15 - vino-testanvisca/Bambino-.webp"
+ },
+ {
+  "name": "macchina",
+  "file": "img/s/macchina.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "15 - vino-testanvisca/Macchina-.webp"
+ },
+ {
+  "name": "moto",
+  "file": "img/s/moto.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "15 - vino-testanvisca/Moto-.webp"
+ },
+ {
+  "name": "muletto",
+  "file": "img/s/muletto.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "15 - vino-testanvisca/Muletto-.webp"
+ },
+ {
+  "name": "trattore",
+  "file": "img/s/trattore.webp",
+  "w": 768,
+  "h": 559,
+  "orig": "768x559",
+  "src": "15 - vino-testanvisca/Trattore-.webp"
+ },
+ {
+  "name": "testanvisca-logo",
+  "file": "img/s/testanvisca-logo.webp",
+  "w": 768,
+  "h": 82,
+  "orig": "768x82",
+  "src": "15 - vino-testanvisca/testanvisca-logo.webp"
+ },
+ {
+  "name": "scivolo",
+  "file": "img/s/scivolo.webp",
+  "w": 300,
+  "h": 568,
+  "orig": "300x568",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/Scivolo.webp"
+ },
+ {
+  "name": "marco-capra-azienda-viti",
+  "file": "img/s/marco-capra-azienda-viti.webp",
+  "w": 1080,
+  "h": 1080,
+  "orig": "1080x1080",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/marco-capra-azienda-viti.webp"
+ },
+ {
+  "name": "marco-capra-cantina-1",
+  "file": "img/s/marco-capra-cantina-1.webp",
+  "w": 720,
+  "h": 1080,
+  "orig": "720x1080",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/marco-capra-cantina-1.webp"
+ },
+ {
+  "name": "marco-capra-vini-bottiglie",
+  "file": "img/s/marco-capra-vini-bottiglie.webp",
+  "w": 1280,
+  "h": 853,
+  "orig": "1280x853",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/marco-capra-vini-bottiglie.webp",
+  "small": "img/s/marco-capra-vini-bottiglie-960.webp"
+ },
+ {
+  "name": "marco-capra-vini-vendemmia",
+  "file": "img/s/marco-capra-vini-vendemmia.webp",
+  "w": 1080,
+  "h": 1080,
+  "orig": "1080x1080",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/marco-capra-vini-vendemmia.webp"
+ },
+ {
+  "name": "seitremenda-home",
+  "file": "img/s/seitremenda-home.webp",
+  "w": 1080,
+  "h": 1272,
+  "orig": "1080x1272",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/seitremenda-home.webp"
+ },
+ {
+  "name": "testanvisca-home",
+  "file": "img/s/testanvisca-home.webp",
+  "w": 1080,
+  "h": 1280,
+  "orig": "1080x1280",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/testanvisca-home.webp"
+ },
+ {
+  "name": "vendemmia-vino-grappolo",
+  "file": "img/s/vendemmia-vino-grappolo.webp",
+  "w": 960,
+  "h": 1440,
+  "orig": "960x1440",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/vendemmia-vino-grappolo.webp"
+ },
+ {
+  "name": "visita-in-cantina-degustazioni",
+  "file": "img/s/visita-in-cantina-degustazioni.webp",
+  "w": 720,
+  "h": 1080,
+  "orig": "720x1080",
+  "src": "99 - biblioteca de midia (nao usada nas paginas)/visita-in-cantina-degustazioni.webp"
+ },
+ {
+  "name": "1-seitremenda",
+  "file": "img/s/1-seitremenda.webp",
+  "w": 600,
+  "h": 1211,
+  "orig": "600x1211",
+  "src": "download/03 - Foto bottiglie/1_Seitremenda.webp"
+ },
+ {
+  "name": "2-langhe-chardonnay",
+  "file": "img/s/2-langhe-chardonnay.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/2_Langhe_Chardonnay.jpg",
+  "small": "img/s/2-langhe-chardonnay-960.webp"
+ },
+ {
+  "name": "3-langhe-nascetta-conna",
+  "file": "img/s/3-langhe-nascetta-conna.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/3_Langhe_Nascetta_Conna.jpg",
+  "small": "img/s/3-langhe-nascetta-conna-960.webp"
+ },
+ {
+  "name": "4-langhe-rosato-ororosa",
+  "file": "img/s/4-langhe-rosato-ororosa.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/4_Langhe_Rosato_Ororosa.jpg",
+  "small": "img/s/4-langhe-rosato-ororosa-960.webp"
+ },
+ {
+  "name": "5-dolcetto-dalba-sireveris",
+  "file": "img/s/5-dolcetto-dalba-sireveris.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/5_Dolcetto_dAlba_Sireveris.jpg",
+  "small": "img/s/5-dolcetto-dalba-sireveris-960.webp"
+ },
+ {
+  "name": "6-barbera-dasti-doppiadi",
+  "file": "img/s/6-barbera-dasti-doppiadi.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/6_Barbera_dAsti_Doppiadi.jpg",
+  "small": "img/s/6-barbera-dasti-doppiadi-960.webp"
+ },
+ {
+  "name": "7-barbera-dasti-cinquantadue",
+  "file": "img/s/7-barbera-dasti-cinquantadue.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/7_Barbera_dAsti_Cinquantadue.jpg",
+  "small": "img/s/7-barbera-dasti-cinquantadue-960.webp"
+ },
+ {
+  "name": "8-moscato-dasti-bricco-delle-merende",
+  "file": "img/s/8-moscato-dasti-bricco-delle-merende.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/8_Moscato_dAsti_Bricco_Delle_Merende.jpg",
+  "small": "img/s/8-moscato-dasti-bricco-delle-merende-960.webp"
+ },
+ {
+  "name": "9-testanvisca",
+  "file": "img/s/9-testanvisca.webp",
+  "w": 1210,
+  "h": 2362,
+  "orig": "1210x2362",
+  "src": "download/03 - Foto bottiglie/9_testanvisca.jpg",
+  "small": "img/s/9-testanvisca-960.webp"
+ },
+ {
+  "name": "seitremenda-tutte",
+  "file": "img/s/seitremenda-tutte.webp",
+  "w": 1280,
+  "h": 942,
+  "orig": "1280x942",
+  "src": "download/03 - Foto bottiglie/seitremenda_tutte.jpg",
+  "small": "img/s/seitremenda-tutte-960.webp"
+ },
+ {
+  "name": "barbera-dasti-cinquantadue",
+  "file": "img/s/barbera-dasti-cinquantadue.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Barbera_dAsti_Cinquantadue.webp"
+ },
+ {
+  "name": "barbera-dasti-doppiadi",
+  "file": "img/s/barbera-dasti-doppiadi.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Barbera_dAsti_Doppiadi.webp"
+ },
+ {
+  "name": "dolcetto-dalba-sireveris",
+  "file": "img/s/dolcetto-dalba-sireveris.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Dolcetto_dAlba_Sireveris.webp"
+ },
+ {
+  "name": "langhe-chardonnay",
+  "file": "img/s/langhe-chardonnay.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Langhe_Chardonnay.webp"
+ },
+ {
+  "name": "langhe-nascetta-conna",
+  "file": "img/s/langhe-nascetta-conna.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Langhe_Nascetta_Conna.webp"
+ },
+ {
+  "name": "langhe-rosato-ororosa",
+  "file": "img/s/langhe-rosato-ororosa.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Langhe_Rosato_Ororosa.webp"
+ },
+ {
+  "name": "moscato-dasti-bricco-delle-merende",
+  "file": "img/s/moscato-dasti-bricco-delle-merende.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Moscato_dAsti_Bricco_Delle_Merende.webp"
+ },
+ {
+  "name": "nebbiolo-dalba-testanvisca-bottiglia",
+  "file": "img/s/nebbiolo-dalba-testanvisca-bottiglia.webp",
+  "w": 656,
+  "h": 1280,
+  "orig": "656x1280",
+  "src": "download/06 - Arquivos linkados nas paginas dos vinhos/Nebbiolo-dalba-testanvisca-bottiglia.webp"
+ },
+ {
+  "name": "team",
+  "file": "img/s/team.webp",
+  "w": 1920,
+  "h": 918,
+  "orig": "2490x1190",
+  "src": "brochure/team.png",
+  "small": "img/s/team-960.webp"
+ },
+ {
+  "name": "germoglio",
+  "file": "img/s/germoglio.webp",
+  "w": 1920,
+  "h": 918,
+  "orig": "2863x1369",
+  "src": "brochure/germoglio.png",
+  "small": "img/s/germoglio-960.webp"
+ },
+ {
+  "name": "mappa-italia",
+  "file": "img/s/mappa-italia.webp",
+  "w": 450,
+  "h": 480,
+  "orig": "450x480",
+  "src": "brochure/mappa.png"
+ }
+]
